@@ -1,0 +1,5 @@
+obj/
+punchedcards
+*.o
+*.dSYM
+.DS_Store

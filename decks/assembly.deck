@@ -1,0 +1,51 @@
+Assembly Language
+FRONT: What does MOV do?
+BACK: Copies data from source to destination. MOV AX, BX copies value in BX into AX. Does not modify the source.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is the difference between the stack and the heap?
+BACK: Stack is LIFO, managed automatically with PUSH/POP, used for local variables and return addresses. Heap is manually managed memory for dynamic allocation.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What are the x86 general purpose registers?
+BACK: EAX (accumulator), EBX (base), ECX (counter), EDX (data), ESI (source index), EDI (destination index), EBP (base pointer), ESP (stack pointer)
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What does PUSH do to the stack?
+BACK: Decrements ESP by the size of the operand, then copies the operand to the memory location pointed to by ESP. Stack grows downward in memory.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is a system call (syscall)?
+BACK: A request from user-space code to the kernel. In Linux x86, you put the syscall number in EAX and arguments in EBX/ECX/EDX, then call INT 0x80.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What does LEA stand for and what does it do?
+BACK: Load Effective Address. Computes the address of the source operand and stores it in the destination. LEA EAX, [EBX+4*ECX] calculates the address without accessing memory.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is the difference between JMP and CALL?
+BACK: JMP transfers control unconditionally without saving a return address. CALL pushes the return address onto the stack then jumps, so RET can come back.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What are the FLAGS register condition bits?
+BACK: ZF (zero flag), CF (carry flag), SF (sign flag), OF (overflow flag), PF (parity flag). Set by arithmetic/comparison instructions, used by conditional jumps.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: How do you write "Hello World" to stdout in x86 Linux?
+BACK: MOV EAX, 4 (sys_write) / MOV EBX, 1 (stdout) / MOV ECX, msg (buffer address) / MOV EDX, len (byte count) / INT 0x80
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is the difference between .text and .data sections?
+BACK: .text holds executable code (read-only usually). .data holds initialized global/static variables (read-write). .bss is for uninitialized globals (zeroed at load).
+CORRECT: 0
+WRONG: 0
+---

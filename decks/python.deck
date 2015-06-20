@@ -1,0 +1,51 @@
+Python Basics
+FRONT: What is a list comprehension?
+BACK: A compact way to create lists. [x*2 for x in range(10)] creates [0, 2, 4, 6, ...18]. Can include conditions: [x for x in range(20) if x % 3 == 0]
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is the difference between a list and a tuple?
+BACK: Lists are mutable (can change after creation), tuples are immutable. Lists use [], tuples use (). Tuples are hashable so they can be dict keys.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What does *args and **kwargs do in a function definition?
+BACK: *args collects extra positional arguments into a tuple. **kwargs collects extra keyword arguments into a dictionary. Lets you write functions that accept any number of arguments.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: How does Python handle memory management?
+BACK: Reference counting plus a cyclic garbage collector. Each object has a refcount. When refcount hits 0, memory is freed. The GC handles circular references that refcount alone can't catch.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is a decorator in Python?
+BACK: A function that wraps another function to modify its behavior. Uses @syntax. @my_decorator above a function def is the same as func = my_decorator(func).
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is the difference between == and 'is'?
+BACK: == checks value equality (calls __eq__). 'is' checks identity (same object in memory). Two different lists with same contents: == is True, 'is' is False.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is the GIL?
+BACK: Global Interpreter Lock. Only one thread can execute Python bytecode at a time in CPython. CPU-bound threads don't get true parallelism. Use multiprocessing for CPU work instead.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What does if __name__ == '__main__' do?
+BACK: Checks if the file is being run directly (not imported). Code inside only executes when the file is the entry point. When imported as a module, __name__ is the module name instead.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is a generator and how is it different from a list?
+BACK: A generator yields values one at a time using yield keyword. Lazy evaluation means it doesn't store everything in memory. Use when iterating over large data that won't fit in RAM.
+CORRECT: 0
+WRONG: 0
+---
+FRONT: What is a virtual environment (venv)?
+BACK: An isolated Python installation with its own packages. Keeps project dependencies separate so different projects can use different versions of the same library. Create with python -m venv myenv.
+CORRECT: 0
+WRONG: 0
+---

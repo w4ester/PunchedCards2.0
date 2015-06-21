@@ -1,5 +1,7 @@
 CXX = g++
 CXXFLAGS = -std=c++11 -Wall -Wextra -I src
+# -lncurses has to come AFTER the object files or you get
+# undefined reference errors. Learned this the hard way.
 LDFLAGS = -lncurses
 
 SRC_DIR = src
